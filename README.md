@@ -92,7 +92,7 @@ Before running this project, make sure you have installed:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/Nanduvasanthi/StudyTrackAI.git
+git clone https://github.com/ChinmaiNatukula/StudyTrack-ai.git
 cd StudyTrackAI
 ```
 
@@ -155,6 +155,7 @@ celery -A studytrack beat -l info
 This project is licensed under the **MIT License** – see the [LICENSE](LICENSE) file for details.
 
 [ Download StudyTrack Presentation](./StudyTrack.pptx)
+
 
 
 
